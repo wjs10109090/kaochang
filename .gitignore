@@ -1,4 +1,4 @@
-﻿# ---- Qt / qmake 构建产物 ----
+# ---- Qt / qmake 构建产物 ----
 Makefile
 Makefile.Debug
 Makefile.Release
@@ -19,6 +19,12 @@ ui_*.h
 *.pro.user
 *.pro.user.*
 *.autosave
+
+# ---- 运行时生成的数据 ----
+face.xml
+*.db
+*.db-journal
+data.csv
 
 # ---- 编辑器 / 系统 ----
 .vs/
